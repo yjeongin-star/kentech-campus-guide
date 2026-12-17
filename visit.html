@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KENTECH Campus Guide | Visit Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="logo-mark">K</span>Campus Guide<small>unofficial</small></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="campus.html">Campus</a></li>
+        <li><a href="fields.html">Field Finder</a></li>
+        <li><a href="visit.html" class="active">Visit Planner</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero small">
+      <div class="container">
+        <span class="eyebrow">Visit Planner</span>
+        <h1>Build your campus visit checklist</h1>
+        <p>Choose what you care about and get a list of stops. Your checklist is saved in this browser, so you can open it again on the day of your visit.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container planner">
+        <!-- ===== Planner form ===== -->
+        <form class="card" id="planForm" novalidate>
+          <div class="form-group">
+            <label for="visitorName">Your name (optional)</label>
+            <input type="text" id="visitorName" placeholder="e.g. Minji" maxlength="30">
+          </div>
+          <div class="form-group">
+            <label for="visitorType">I am a…</label>
+            <select id="visitorType">
+              <option value="student">Prospective student</option>
+              <option value="parent">Parent / Guardian</option>
+              <option value="visitor">General visitor</option>
+            </select>
+          </div>
+          <fieldset class="form-group" id="interestGroup">
+            <legend>I want to see…</legend>
+            <!-- Checkboxes are created by script.js from INTERESTS -->
+          </fieldset>
+          <button type="submit" class="btn btn-primary" style="width:100%">Make my checklist</button>
+          <p class="form-error" id="formError" role="alert"></p>
+        </form>
+
+        <!-- ===== Generated checklist ===== -->
+        <div class="card" id="planOutput">
+          <h3>Your checklist</h3>
+          <p class="section-sub" style="margin:4px 0 0">Fill in the form to create a checklist.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section style="background:#fff;">
+      <div class="container" style="max-width:800px">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <p class="section-sub">Type a keyword to filter the questions.</p>
+        <input type="search" class="search" id="faqSearch" placeholder="Search FAQ (e.g. dorm, food)" style="max-width:none; margin-bottom:12px">
+        <div id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Unofficial guide made by Jeongin Yoon for Introduction to AI Programming (2026 Fall). Not affiliated with the official KENTECH website.</span>
+      <span>Official info: <a href="https://www.kentech.ac.kr" target="_blank" rel="noopener">kentech.ac.kr</a></span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
