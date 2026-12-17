@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KENTECH Campus Guide | Field Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="logo-mark">K</span>Campus Guide<small>unofficial</small></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="campus.html">Campus</a></li>
+        <li><a href="fields.html" class="active">Field Finder</a></li>
+        <li><a href="visit.html">Visit Planner</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero small">
+      <div class="container">
+        <span class="eyebrow">Field Finder</span>
+        <h1>Which energy field fits you?</h1>
+        <p>KENTECH's Department of Energy Engineering covers six fields. Answer 5 questions to find your best match.</p>
+      </div>
+    </section>
+
+    <!-- ===== Quiz ===== -->
+    <section>
+      <div class="container">
+        <div class="quiz-box">
+          <div class="card" id="quizCard">
+            <div class="progress"><div class="progress-bar" id="quizProgress"></div></div>
+            <span class="q-count" id="qCount"></span>
+            <h2 class="question" id="qText"></h2>
+            <div class="options" id="qOptions"></div>
+            <div class="quiz-nav">
+              <button class="btn btn-outline" id="backBtn">← Back</button>
+            </div>
+          </div>
+          <!-- Result is shown here after the last question -->
+          <div id="quizResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== All six fields ===== -->
+    <section style="background:#fff;">
+      <div class="container">
+        <h2 class="section-title">The six fields</h2>
+        <p class="section-sub">A short overview of each field and the kind of topics it covers.</p>
+        <div class="grid-3" id="fieldGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Unofficial guide made by Jeongin Yoon for Introduction to AI Programming (2026 Fall). Not affiliated with the official KENTECH website.</span>
+      <span>Official info: <a href="https://www.kentech.ac.kr" target="_blank" rel="noopener">kentech.ac.kr</a></span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
