@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KENTECH Campus Guide | Campus Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo"><span class="logo-mark">K</span>Campus Guide<small>unofficial</small></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="campus.html" class="active">Campus</a></li>
+        <li><a href="fields.html">Field Finder</a></li>
+        <li><a href="visit.html">Visit Planner</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero small">
+      <div class="container">
+        <span class="eyebrow">Campus Explorer</span>
+        <h1>Every building, in one place</h1>
+        <p>Filter by what you want to see, or search by name. Click a card for details and a visit tip.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <!-- Filter buttons are created by script.js from CATEGORY_LABELS -->
+        <div class="toolbar">
+          <div class="chips" id="filterChips"></div>
+          <input type="search" class="search" id="buildingSearch" placeholder="Search buildings (e.g. dorm, gym)">
+        </div>
+        <p class="result-count" id="resultCount"></p>
+        <!-- Building cards are rendered here by script.js -->
+        <div class="grid-3" id="buildingGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Building detail modal ===== -->
+  <div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Unofficial guide made by Jeongin Yoon for Introduction to AI Programming (2026 Fall). Not affiliated with the official KENTECH website.</span>
+      <span>Official info: <a href="https://www.kentech.ac.kr" target="_blank" rel="noopener">kentech.ac.kr</a></span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
